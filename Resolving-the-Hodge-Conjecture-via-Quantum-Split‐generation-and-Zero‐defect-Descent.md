@@ -24,8 +24,7 @@ $$
 & cl_X^p(\pi_{X*}(W_{univ}\cap KS(X)))=\alpha \Longrightarrow Hdg^p(X)=\text{span}_{\mathbb{Q}}\{[Z]\} &&(1.18) \end{aligned}
 $$
 
-#HodgeConjecture #HodgeZeroDefectProof⁠ #ZerodefectDescent #HomologicalMirrorSymmetry #QuantumSplitgeneration #OminimalGeometry  #KugaSatakeDeligneLift #AlgebraicCycles #FukayaCategory #ChowGroups #ClayMath
+#HodgeConjecture #HodgeZeroDefectProof⁠ #ZerodefectDescent #HomologicalMirrorSymmetry #QuantumSplitgeneration #OminimalGeometry  #KugaSatakeDeligneLift #AlgebraicCycles #FukayaCategory #ChowGroups #PinnacleProblems #JustinSunPrize #MillenniumPrizeProblems #ClayMath
 
 ## Licensing
-The source code and mathematical formulas in this repository are licensed under the MIT License. 
-The text content is licensed under the CC BY-NC 4.0 License.
+The source code and mathematical formulas in this repository are licensed under the GNU Affero General Public License v3 (AGPL-3.0). The text content is licensed under the CC BY-NC 4.0 License.
